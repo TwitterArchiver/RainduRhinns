@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1811843582229381123",
+    "conversation_id": "2124157165896372334",
+    "created_at": "2026-11-21T15:05:07.000Z",
+    "display_text_range": [
+      0,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T16:05:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124157165896372334"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2122593034110119936",
+          "start": 3,
+          "username": "user137040"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124157165896372334",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 22
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122595989395771575",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @user137040: 男生都是怎么找到男朋友的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1811843582229381123",
+        "conversation_id": "2124157165896372334",
+        "created_at": "2026-11-21T15:05:07.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T16:05:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124157165896372334"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2122593034110119936",
+              "start": 3,
+              "username": "user137040"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124157165896372334",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122595989395771575",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @user137040: 男生都是怎么找到男朋友的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2122593034110119936",
+        "conversation_id": "2122595989395771575",
+        "created_at": "2026-11-17T07:41:34.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T08:41:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122595989395771575"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122595989395771575",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 115,
+          "impression_count": 344645,
+          "like_count": 760,
+          "quote_count": 5,
+          "reply_count": 160,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "男生都是怎么找到男朋友的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-12T19:22:45.000Z",
+        "description": "NSFW 友跨Gay top 超级正太控请小男孩和我玩）炫压抑国男PhD转型男同博主失败中 促智药爱好者 业余的药物使用/神经科学/医学人类学/神经药理学/法医学内容博客 psychedelics lover 致幻剂使用和研究爱好者 #Drugtwt 有提问箱↓",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 125,
+                "start": 117,
+                "tag": "Drugtwt"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "popibox.top/p/h4s7lhlr",
+                "end": 23,
+                "expanded_url": "http://popibox.top/p/h4s7lhlr",
+                "start": 0,
+                "url": "https://t.co/bbS8wDOc10"
+              }
+            ]
+          }
+        },
+        "id": "1811843582229381123",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124157165896372334",
+        "name": "Rhinnschneevall",
+        "pinned_tweet_id": "2017581416650052027",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1811850889470103552/M46HQocY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1345,
+          "following_count": 898,
+          "like_count": 4748,
+          "listed_count": 3,
+          "media_count": 180,
+          "tweet_count": 2702
+        },
+        "url": "https://t.co/bbS8wDOc10",
+        "username": "RainduRhinns",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-17T07:33:31.000Z",
+        "description": "04-170-57-side\ndy95…25 是本人，别问我号了",
+        "id": "2122593034110119936",
+        "is_identity_verified": false,
+        "location": "shenzhen",
+        "most_recent_tweet_id": "2123798829585826026",
+        "name": "失衡",
+        "pinned_tweet_id": "2122637253436653923",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122594412194824192/5uey6ndz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 929,
+          "following_count": 0,
+          "like_count": 65,
+          "listed_count": 2,
+          "media_count": 6,
+          "tweet_count": 22
+        },
+        "url": "",
+        "username": "user137040",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

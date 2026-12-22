@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1811843582229381123",
+    "conversation_id": "2112163281469370465",
+    "created_at": "2026-10-19T12:45:43.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T13:45:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112163281469370465"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1294570215255113728",
+          "start": 3,
+          "username": "Runewaver"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112163281469370465",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111854732474302829",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Runewaver: 很显然，当暴露在公共视野中的「年轻人抗议者」的主体是富裕中产二代三代，主张是基于反共主义、经济自由主义时，某些人的立场就是「捍卫年轻人的自由，打倒邪恶的保守派」；而当年轻人的主体来自劳动者家庭，主张是基于泛左翼思想时，叙事就变成「支持社会中坚有产公…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1811843582229381123",
+        "conversation_id": "2112163281469370465",
+        "created_at": "2026-10-19T12:45:43.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T13:45:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112163281469370465"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1294570215255113728",
+              "start": 3,
+              "username": "Runewaver"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112163281469370465",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111854732474302829",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Runewaver: 很显然，当暴露在公共视野中的「年轻人抗议者」的主体是富裕中产二代三代，主张是基于反共主义、经济自由主义时，某些人的立场就是「捍卫年轻人的自由，打倒邪恶的保守派」；而当年轻人的主体来自劳动者家庭，主张是基于泛左翼思想时，叙事就变成「支持社会中坚有产公…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1294570215255113728",
+        "conversation_id": "2111854732474302829",
+        "created_at": "2026-10-18T16:19:39.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T17:19:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111854732474302829"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111854732474302829",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 988,
+          "like_count": 34,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "很显然，当暴露在公共视野中的「年轻人抗议者」的主体是富裕中产二代三代，主张是基于反共主义、经济自由主义时，某些人的立场就是「捍卫年轻人的自由，打倒邪恶的保守派」；而当年轻人的主体来自劳动者家庭，主张是基于泛左翼思想时，叙事就变成「支持社会中坚有产公民和纪律部队一起镇压左翼暴徒」"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-12T19:22:45.000Z",
+        "description": "NSFW 友跨Gay top 超级正太控请小男孩和我玩）炫压抑国男PhD转型男同博主失败中 促智药爱好者 业余的药物使用/神经科学/医学人类学/神经药理学/法医学内容博客 psychedelics lover 致幻剂使用和研究爱好者 #Drugtwt 有提问箱↓",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 125,
+                "start": 117,
+                "tag": "Drugtwt"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "popibox.top/p/h4s7lhlr",
+                "end": 23,
+                "expanded_url": "http://popibox.top/p/h4s7lhlr",
+                "start": 0,
+                "url": "https://t.co/bbS8wDOc10"
+              }
+            ]
+          }
+        },
+        "id": "1811843582229381123",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112163281469370465",
+        "name": "Rhinnschneevall",
+        "pinned_tweet_id": "2055874505030111627",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1811850889470103552/M46HQocY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1287,
+          "following_count": 880,
+          "like_count": 4565,
+          "listed_count": 2,
+          "media_count": 173,
+          "tweet_count": 2624
+        },
+        "url": "https://t.co/bbS8wDOc10",
+        "username": "RainduRhinns",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-15T09:42:54.000Z",
+        "description": "Socialismo del Tecera Pocision/Getululismo\nMorena-MLP-Libre-FSLN-PH-PSUV-RC-PT-PJ-FA-MAS-PCCh\n理论化学入门/拉美现代当代政治趣味\n偶像梦幻祭/pjsk\n中文/English/Español\n想要一面Wiphala",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mobile.twitter.com/Runewaver",
+                "end": 23,
+                "expanded_url": "https://mobile.twitter.com/Runewaver",
+                "start": 0,
+                "url": "https://t.co/faTILGBade"
+              }
+            ]
+          }
+        },
+        "id": "1294570215255113728",
+        "is_identity_verified": false,
+        "location": "私立梦之咲学园",
+        "most_recent_tweet_id": "2112154058438201607",
+        "name": "ROK🏳️‍🌈🇧🇴🇦🇷🇮🇪",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1294570215255113728/1736113883",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1772223957502185472/tBjfpGqW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1023,
+          "following_count": 423,
+          "like_count": 15839,
+          "listed_count": 4,
+          "media_count": 689,
+          "tweet_count": 4118
+        },
+        "url": "https://t.co/faTILGBade",
+        "username": "Runewaver",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

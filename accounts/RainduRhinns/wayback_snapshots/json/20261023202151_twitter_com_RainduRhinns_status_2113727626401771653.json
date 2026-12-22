@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1811843582229381123",
+    "conversation_id": "2113727626401771653",
+    "created_at": "2026-10-23T20:21:51.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T21:21:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113727626401771653"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/freedom_lian/s…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/freedom_lian/status/2113333333723881562",
+          "start": 4,
+          "url": "https://t.co/6Z2G5wERDn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113727626401771653",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113333333723881562",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "谁上班 https://t.co/6Z2G5wERDn"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1811843582229381123",
+        "conversation_id": "2113727626401771653",
+        "created_at": "2026-10-23T20:21:51.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T21:21:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113727626401771653"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/freedom_lian/s…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/freedom_lian/status/2113333333723881562",
+              "start": 4,
+              "url": "https://t.co/6Z2G5wERDn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113727626401771653",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113333333723881562",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "谁上班 https://t.co/6Z2G5wERDn"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1170107964834926592",
+        "conversation_id": "2113333333723881562",
+        "created_at": "2026-10-22T18:15:05.000Z",
+        "display_text_range": [
+          0,
+          154
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T19:15:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113333333723881562"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113333333723881562",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 835,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "支持DEI hire干烂白男，白男人均优绩主义内卷不输小黄人，普遍看不起我们脑子笨跑得慢的，techbro在家全靠妻子照顾上班996卷烂别人，搞职场小团体歧视女性嘴上还当伪君子，出轨强奸也暗搓搓的执法难度远大于穷人。白男自我感觉良好可以学司马克自己开公司雇白男，然后因为racist被boycott遗臭万年😁"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-12T19:22:45.000Z",
+        "description": "NSFW 友跨Gay top 超级正太控请小男孩和我玩）炫压抑国男PhD转型男同博主失败中 促智药爱好者 业余的药物使用/神经科学/医学人类学/神经药理学/法医学内容博客 psychedelics lover 致幻剂使用和研究爱好者 #Drugtwt 有提问箱↓",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 125,
+                "start": 117,
+                "tag": "Drugtwt"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "popibox.top/p/h4s7lhlr",
+                "end": 23,
+                "expanded_url": "http://popibox.top/p/h4s7lhlr",
+                "start": 0,
+                "url": "https://t.co/bbS8wDOc10"
+              }
+            ]
+          }
+        },
+        "id": "1811843582229381123",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113727626401771653",
+        "name": "Rhinnschneevall",
+        "pinned_tweet_id": "2055874505030111627",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1811850889470103552/M46HQocY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1293,
+          "following_count": 882,
+          "like_count": 4606,
+          "listed_count": 2,
+          "media_count": 175,
+          "tweet_count": 2635
+        },
+        "url": "https://t.co/bbS8wDOc10",
+        "username": "RainduRhinns",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-06T22:54:21.000Z",
+        "description": "欢迎在下面的steam商店把《捡到富婆上司的男宠》加入愿望单。Discord不定期和好厚米聊游戏：https://t.co/OWvUVz2Ju2 我亲自实名上网 @chemgeeklian",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 94,
+                "start": 81,
+                "username": "chemgeeklian"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "discord.gg/Edj7gc3jMR",
+                "end": 72,
+                "expanded_url": "https://discord.gg/Edj7gc3jMR",
+                "start": 49,
+                "url": "https://t.co/OWvUVz2Ju2"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "store.steampowered.com/app/5013140/_/",
+                "end": 23,
+                "expanded_url": "https://store.steampowered.com/app/5013140/_/",
+                "start": 0,
+                "url": "https://t.co/Rq5OqyuWh3"
+              }
+            ]
+          }
+        },
+        "id": "1170107964834926592",
+        "is_identity_verified": false,
+        "location": "Chicago",
+        "most_recent_tweet_id": "2113510554127987085",
+        "name": "Freedom_Lian",
+        "pinned_tweet_id": "2103307428615913909",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1170107964834926592/1776640801",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104392018793275392/x_3smX-V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3592,
+          "following_count": 448,
+          "like_count": 18687,
+          "listed_count": 20,
+          "media_count": 2475,
+          "tweet_count": 17288
+        },
+        "url": "https://t.co/Rq5OqyuWh3",
+        "username": "Freedom_Lian",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

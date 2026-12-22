@@ -1,0 +1,348 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117341616776077312"
+      ],
+      "media_source_tweet_id": [
+        "2117341631103783236"
+      ]
+    },
+    "author_id": "1811843582229381123",
+    "conversation_id": "2117533960645619732",
+    "created_at": "2026-11-03T08:26:52.000Z",
+    "display_text_range": [
+      0,
+      75
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T09:26:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117533960645619732"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 42,
+          "start": 35,
+          "tag": "femboy"
+        },
+        {
+          "end": 46,
+          "start": 43,
+          "tag": "男娘"
+        },
+        {
+          "end": 51,
+          "start": 47,
+          "tag": "男の娘"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1870078920621731842",
+          "start": 3,
+          "username": "ReisuiMirai"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/hGp5SchVmX",
+          "end": 75,
+          "expanded_url": "https://x.com/ReisuiMirai/status/2117341631103783236/photo/1",
+          "media_key": "3_2117341616776077312",
+          "start": 52,
+          "url": "https://t.co/hGp5SchVmX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117533960645619732",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117341616776077312"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 85
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117341631103783236",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ReisuiMirai: “都说了老子是男的，听不懂吗？”\n\n#femboy #男娘 #男の娘 https://t.co/hGp5SchVmX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1448,
+        "media_key": "3_2117341616776077312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWJO-3gW4AAb-DS.jpg",
+        "width": 1086
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117341616776077312"
+          ],
+          "media_source_tweet_id": [
+            "2117341631103783236"
+          ]
+        },
+        "author_id": "1811843582229381123",
+        "conversation_id": "2117533960645619732",
+        "created_at": "2026-11-03T08:26:52.000Z",
+        "display_text_range": [
+          0,
+          75
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T09:26:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117533960645619732"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 42,
+              "start": 35,
+              "tag": "femboy"
+            },
+            {
+              "end": 46,
+              "start": 43,
+              "tag": "男娘"
+            },
+            {
+              "end": 51,
+              "start": 47,
+              "tag": "男の娘"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1870078920621731842",
+              "start": 3,
+              "username": "ReisuiMirai"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hGp5SchVmX",
+              "end": 75,
+              "expanded_url": "https://x.com/ReisuiMirai/status/2117341631103783236/photo/1",
+              "media_key": "3_2117341616776077312",
+              "start": 52,
+              "url": "https://t.co/hGp5SchVmX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117533960645619732",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117341616776077312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 85
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117341631103783236",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ReisuiMirai: “都说了老子是男的，听不懂吗？”\n\n#femboy #男娘 #男の娘 https://t.co/hGp5SchVmX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117341616776077312"
+          ]
+        },
+        "author_id": "1870078920621731842",
+        "conversation_id": "2117341631103783236",
+        "created_at": "2026-11-02T19:42:37.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T20:42:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117341631103783236"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 25,
+              "start": 18,
+              "tag": "femboy"
+            },
+            {
+              "end": 29,
+              "start": 26,
+              "tag": "男娘"
+            },
+            {
+              "end": 34,
+              "start": 30,
+              "tag": "男の娘"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/hGp5SchVmX",
+              "end": 58,
+              "expanded_url": "https://x.com/ReisuiMirai/status/2117341631103783236/photo/1",
+              "media_key": "3_2117341616776077312",
+              "start": 35,
+              "url": "https://t.co/hGp5SchVmX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117341631103783236",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117341616776077312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 588,
+          "impression_count": 35174,
+          "like_count": 2746,
+          "quote_count": 6,
+          "reply_count": 31,
+          "retweet_count": 85
+        },
+        "reply_settings": "everyone",
+        "text": "“都说了老子是男的，听不懂吗？”\n\n#femboy #男娘 #男の娘 https://t.co/hGp5SchVmX"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-12T19:22:45.000Z",
+        "description": "NSFW 友跨Gay top 超级正太控请小男孩和我玩）炫压抑国男PhD转型男同博主失败中 促智药爱好者 业余的药物使用/神经科学/医学人类学/神经药理学/法医学内容博客 psychedelics lover 致幻剂使用和研究爱好者 #Drugtwt 有提问箱↓",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 125,
+                "start": 117,
+                "tag": "Drugtwt"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "popibox.top/p/h4s7lhlr",
+                "end": 23,
+                "expanded_url": "http://popibox.top/p/h4s7lhlr",
+                "start": 0,
+                "url": "https://t.co/bbS8wDOc10"
+              }
+            ]
+          }
+        },
+        "id": "1811843582229381123",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117533960645619732",
+        "name": "Rhinnschneevall",
+        "pinned_tweet_id": "2055874505030111627",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1811850889470103552/M46HQocY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1303,
+          "following_count": 883,
+          "like_count": 4650,
+          "listed_count": 2,
+          "media_count": 176,
+          "tweet_count": 2659
+        },
+        "url": "https://t.co/bbS8wDOc10",
+        "username": "RainduRhinns",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-20T12:09:06.000Z",
+        "description": "🚪52 |40歲♂男の娘|Femboy|生理男|东方project |MTX |🥺|ABDL|物化 |私はうつ病と不安障害がありま|",
+        "id": "1870078920621731842",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2117521889023410525",
+        "name": "星熊童子",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1870078920621731842/1764942557",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115653476550098944/EZML1J60_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3385,
+          "following_count": 210,
+          "like_count": 25345,
+          "listed_count": 19,
+          "media_count": 411,
+          "tweet_count": 4068
+        },
+        "url": "",
+        "username": "ReisuiMirai",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1811843582229381123",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "id": "1466058925661245445",
+          "name": "Jean-Luc Mélenchon"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "id": "1466058925661245445",
+          "name": "Jean-Luc Mélenchon"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1466058925661245445",
+          "name": "Jean-Luc Mélenchon"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1483822657963397121",
+          "name": "France politics"
+        }
+      }
+    ],
+    "conversation_id": "2121575156976116185",
+    "created_at": "2026-11-14T12:05:09.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T13:05:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121575156976116185"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/alertesinfos/s…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/alertesinfos/status/2119048008280969246",
+          "start": 6,
+          "url": "https://t.co/5n6QFe47p5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121575156976116185",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119048008280969246",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "Roh…. https://t.co/5n6QFe47p5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 582,
+        "media_key": "3_2119047935992217600",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWhe3t7XQAAmH4z.jpg",
+        "width": 932
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1811843582229381123",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1466058925661245445",
+              "name": "Jean-Luc Mélenchon"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "id": "1466058925661245445",
+              "name": "Jean-Luc Mélenchon"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1466058925661245445",
+              "name": "Jean-Luc Mélenchon"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1483822657963397121",
+              "name": "France politics"
+            }
+          }
+        ],
+        "conversation_id": "2121575156976116185",
+        "created_at": "2026-11-14T12:05:09.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T13:05:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121575156976116185"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/alertesinfos/s…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/alertesinfos/status/2119048008280969246",
+              "start": 6,
+              "url": "https://t.co/5n6QFe47p5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121575156976116185",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119048008280969246",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Roh…. https://t.co/5n6QFe47p5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119047935992217600"
+          ]
+        },
+        "author_id": "959531564341317632",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "id": "1466058925661245445",
+              "name": "Jean-Luc Mélenchon"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "id": "1466058925661245445",
+              "name": "Jean-Luc Mélenchon"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1466058925661245445",
+              "name": "Jean-Luc Mélenchon"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1483822657963397121",
+              "name": "France politics"
+            }
+          }
+        ],
+        "conversation_id": "2119048008280969246",
+        "created_at": "2026-11-07T12:43:09.000Z",
+        "display_text_range": [
+          0,
+          275
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T13:43:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119048008280969246"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/rUe1ZRMCDb",
+              "end": 299,
+              "expanded_url": "https://x.com/AlertesInfos/status/2119048008280969246/photo/1",
+              "media_key": "3_2119047935992217600",
+              "start": 276,
+              "url": "https://t.co/rUe1ZRMCDb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119048008280969246",
+        "lang": "fr",
+        "media_metadata": [
+          {
+            "media_key": "3_2119047935992217600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "🇫🇷 FLASH - LFI a dévoilé le programme de Jean-Luc Mélenchon pour la présidentielle de 2027. Parmi les propositions :\n\n- Autoriser jusqu’à 3 jours d’arrêt maladie autodéclaré, sans consulter de médecin.\n\n- Accorder 7 jours de congé après le décès d’un ami.\n\n- Porter le SMIC à 1.700€ net par mois, soit une hausse de 220€.\n\n- Ramener l’âge de départ à la retraite de 64 à 60 ans, avec une retraite à taux plein après 40 années de cotisation.\n\n- Réduire progressivement la durée du travail à 32 heures par semaine.\n\n- Instaurer un service écologique obligatoire de 9 mois pour les moins de 25 ans, rémunéré au SMIC.\n\n- Faire rembourser les soins à 100% par la Sécurité sociale.\n\n- Prendre en charge les séances de psychothérapie des moins de 26 ans.\n\n- Fixer un plafond de 12 millions d’euros pour les héritages.\n\n- Augmenter les APL de 10% pour aider à payer les loyers.\n\n- Bloquer les prix de certains produits essentiels afin de limiter les hausses excessives.\n\n- Revaloriser les salaires des fonctionnaires.\n\n- Garantir un revenu minimum aux jeunes grâce à une allocation.\n\n- Proposer aux étudiants des repas à 1€.\n\n- Limiter à 1 pour 20 l’écart entre les rémunérations au sein d’une même entreprise.\n\n- Soumettre les aides publiques aux entreprises à des engagements sociaux et écologiques.\n\n- Rétablir l’ISF afin d’accroître l’imposition des grandes fortunes.\n\n- Mettre en place la taxe Zucman pour taxer davantage les milliardaires.\n\n- Répartir l’impôt sur le revenu en 14 tranches pour augmenter la contribution des plus riches.\n\n- Engager une sortie progressive du nucléaire.\n\n- Atteindre une production d’électricité issue à 100% des énergies renouvelables d’ici 2060.\n\n- Interdire les vols entre 23h et 6h.\n\n- Suspendre les zones à faibles émissions (ZFE), qui restreignent la circulation des véhicules les plus polluants dans certaines villes.\n\n- Passer de la Ve à la VIe République en donnant davantage de pouvoir aux citoyens.\n\n- Supprimer le 49.3, qui permet au gouvernement de faire adopter un texte sans vote.\n\n- Intensifier la lutte contre les discriminations, notamment au sein de la police.\n\n- Reconnaître comme crime d’État le massacre des Algériens du 17 octobre 1961.\n\n- Renégocier les traités européens et refuser l’application de certaines règles européennes jugées incompatibles avec le programme.\n\n- Quitter progressivement le commandement militaire intégré de l’OTAN.\n\n- Soutenir la création d’un État palestinien aux côtés d’Israël."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 31652,
+          "impression_count": 22593480,
+          "like_count": 128881,
+          "quote_count": 6268,
+          "reply_count": 8002,
+          "retweet_count": 33885
+        },
+        "reply_settings": "everyone",
+        "text": "🇫🇷 FLASH - LFI a dévoilé le programme de Jean-Luc Mélenchon pour la présidentielle de 2027. Parmi les propositions :\n\n- Autoriser jusqu’à 3 jours d’arrêt maladie autodéclaré, sans consulter de médecin.\n\n- Accorder 7 jours de congé après le décès d’un ami.\n\n- Porter le SMIC à https://t.co/rUe1ZRMCDb"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-12T19:22:45.000Z",
+        "description": "NSFW 友跨Gay top 超级正太控请小男孩和我玩）炫压抑国男PhD转型男同博主失败中 促智药爱好者 业余的药物使用/神经科学/医学人类学/神经药理学/法医学内容博客 psychedelics lover 致幻剂使用和研究爱好者 #Drugtwt 有提问箱↓",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 125,
+                "start": 117,
+                "tag": "Drugtwt"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "popibox.top/p/h4s7lhlr",
+                "end": 23,
+                "expanded_url": "http://popibox.top/p/h4s7lhlr",
+                "start": 0,
+                "url": "https://t.co/bbS8wDOc10"
+              }
+            ]
+          }
+        },
+        "id": "1811843582229381123",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121575156976116185",
+        "name": "Rhinnschneevall",
+        "pinned_tweet_id": "2017581416650052027",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1811850889470103552/M46HQocY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1346,
+          "following_count": 898,
+          "like_count": 4736,
+          "listed_count": 3,
+          "media_count": 180,
+          "tweet_count": 2702
+        },
+        "url": "https://t.co/bbS8wDOc10",
+        "username": "RainduRhinns",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-02-02T20:58:46.000Z",
+        "description": "✍️ L’information dans la seconde • 🗞️ Média indépendant • 🔔 Activez nos notifications pour ne rien manquer de l’actualité • 📩 Contact@alertesinfos.net",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "alertesinfos.net",
+                "end": 23,
+                "expanded_url": "https://alertesinfos.net",
+                "start": 0,
+                "url": "https://t.co/3oWFwWTtw9"
+              }
+            ]
+          }
+        },
+        "id": "959531564341317632",
+        "is_identity_verified": false,
+        "location": "France",
+        "most_recent_tweet_id": "2120999125063790667",
+        "name": "AlertesInfos",
+        "pinned_tweet_id": "2120533438277034104",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/959531564341317632/1777490873",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052382244526821379/fc5NwfJy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 888781,
+          "following_count": 252,
+          "like_count": 8180,
+          "listed_count": 1349,
+          "media_count": 9802,
+          "tweet_count": 15053
+        },
+        "url": "https://t.co/3oWFwWTtw9",
+        "username": "AlertesInfos",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

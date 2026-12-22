@@ -1,0 +1,370 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_914898012370907136"
+      ],
+      "media_source_tweet_id": [
+        "914898023808876544"
+      ]
+    },
+    "author_id": "1811843582229381123",
+    "conversation_id": "2130020532171227158",
+    "created_at": "2026-12-07T19:24:03.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T20:24:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130020532171227158"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "169493889",
+          "start": 3,
+          "username": "ayuzu_s"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/H9dD31a2b4",
+          "end": 57,
+          "expanded_url": "https://x.com/ayuzu_s/status/914898023808876544/photo/1",
+          "media_key": "3_914898012370907136",
+          "start": 34,
+          "url": "https://t.co/H9dD31a2b4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130020532171227158",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_914898012370907136"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 929
+    },
+    "referenced_tweets": [
+      {
+        "id": "914898023808876544",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ayuzu_s: 編み上げパンツをわざわざいやらしく履く。 https://t.co/H9dD31a2b4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_914898012370907136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/DLJe5RkUMAAvstt.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_914898012375154688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/DLJe5RlVAAA2Y9L.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_914898012366823424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/DLJe5RjV4AAlsF0.jpg",
+        "width": 1462
+      },
+      {
+        "height": 2048,
+        "media_key": "3_914898012375101441",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/DLJe5RlUMAEMSjD.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_914898012370907136"
+          ],
+          "media_source_tweet_id": [
+            "914898023808876544"
+          ]
+        },
+        "author_id": "1811843582229381123",
+        "conversation_id": "2130020532171227158",
+        "created_at": "2026-12-07T19:24:03.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T20:24:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130020532171227158"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "169493889",
+              "start": 3,
+              "username": "ayuzu_s"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/H9dD31a2b4",
+              "end": 57,
+              "expanded_url": "https://x.com/ayuzu_s/status/914898023808876544/photo/1",
+              "media_key": "3_914898012370907136",
+              "start": 34,
+              "url": "https://t.co/H9dD31a2b4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130020532171227158",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_914898012370907136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 929
+        },
+        "referenced_tweets": [
+          {
+            "id": "914898023808876544",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ayuzu_s: 編み上げパンツをわざわざいやらしく履く。 https://t.co/H9dD31a2b4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_914898012370907136",
+            "3_914898012375154688",
+            "3_914898012366823424",
+            "3_914898012375101441"
+          ]
+        },
+        "author_id": "169493889",
+        "conversation_id": "914898023808876544",
+        "created_at": "2017-10-02T17:01:01.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2017-10-02T17:31:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "914898023808876544"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/H9dD31a2b4",
+              "end": 44,
+              "expanded_url": "https://x.com/ayuzu_s/status/914898023808876544/photo/1",
+              "media_key": "3_914898012370907136",
+              "start": 21,
+              "url": "https://t.co/H9dD31a2b4"
+            },
+            {
+              "display_url": "pic.x.com/H9dD31a2b4",
+              "end": 44,
+              "expanded_url": "https://x.com/ayuzu_s/status/914898023808876544/photo/2",
+              "media_key": "3_914898012375154688",
+              "start": 21,
+              "url": "https://t.co/H9dD31a2b4"
+            },
+            {
+              "display_url": "pic.x.com/H9dD31a2b4",
+              "end": 44,
+              "expanded_url": "https://x.com/ayuzu_s/status/914898023808876544/photo/3",
+              "media_key": "3_914898012366823424",
+              "start": 21,
+              "url": "https://t.co/H9dD31a2b4"
+            },
+            {
+              "display_url": "pic.x.com/H9dD31a2b4",
+              "end": 44,
+              "expanded_url": "https://x.com/ayuzu_s/status/914898023808876544/photo/4",
+              "media_key": "3_914898012375101441",
+              "start": 21,
+              "url": "https://t.co/H9dD31a2b4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "914898023808876544",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_914898012370907136"
+          },
+          {
+            "media_key": "3_914898012375154688"
+          },
+          {
+            "media_key": "3_914898012366823424"
+          },
+          {
+            "media_key": "3_914898012375101441"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": true,
+        "public_metrics": {
+          "bookmark_count": 220,
+          "impression_count": 0,
+          "like_count": 5387,
+          "quote_count": 24,
+          "reply_count": 13,
+          "retweet_count": 929
+        },
+        "reply_settings": "everyone",
+        "text": "編み上げパンツをわざわざいやらしく履く。 https://t.co/H9dD31a2b4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-07-12T19:22:45.000Z",
+        "description": "NSFW 友跨Gay top 超级正太控请小男孩和我玩）炫压抑国男PhD转型男同博主失败中 促智药爱好者 业余的药物使用/神经科学/医学人类学/神经药理学/法医学内容博客 psychedelics lover 致幻剂使用和研究爱好者 #Drugtwt",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 125,
+                "start": 117,
+                "tag": "Drugtwt"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "popibox.top/p/h4s7lhlr",
+                "end": 23,
+                "expanded_url": "http://popibox.top/p/h4s7lhlr",
+                "start": 0,
+                "url": "https://t.co/bbS8wDNEbs"
+              }
+            ]
+          }
+        },
+        "id": "1811843582229381123",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130020532171227158",
+        "name": "Rhinnschneevall",
+        "pinned_tweet_id": "2017581416650052027",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1811850889470103552/M46HQocY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1351,
+          "following_count": 902,
+          "like_count": 4789,
+          "listed_count": 3,
+          "media_count": 184,
+          "tweet_count": 2734
+        },
+        "url": "https://t.co/bbS8wDNEbs",
+        "username": "RainduRhinns",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-07-22T13:39:44.000Z",
+        "description": "Photo / Graphic artist 男イラスト参考にもどうぞ。📚商業誌『妄想ポーズ集』『妄想ポーズ集sprout』『妄想資料室』『LICHT』『Fake it』etc … #ZUYART",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 98,
+                "start": 91,
+                "tag": "ZUYART"
+              }
+            ]
+          }
+        },
+        "id": "169493889",
+        "is_identity_verified": false,
+        "location": "Not AI",
+        "most_recent_tweet_id": "2130011482566136088",
+        "name": "すず屋 。",
+        "pinned_tweet_id": "2044415339489116241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/169493889/1756623570",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116841796622036992/yhT6MxGZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 157666,
+          "following_count": 2091,
+          "like_count": 83459,
+          "listed_count": 1312,
+          "media_count": 943,
+          "tweet_count": 109496
+        },
+        "url": "",
+        "username": "ayuzu_s",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
